@@ -1,0 +1,72 @@
+:root {
+  --cumara-oscuro: #0B5D67;
+  --cumara-medio: #0F8A8B;
+  --cumara-claro: #8FD6C8;
+  --cumara-menta-suave: #E3F3F0;
+  --cumara-crema: #F2E9D8;
+  --cumara-negro: #1C1F2A;
+}
+
+body {
+  background-color: #f7f9fa;
+  color: var(--cumara-negro);
+  font-size: 16px;
+}
+
+.bg-cumara-oscuro { background-color: var(--cumara-oscuro) !important; }
+.bg-cumara-menta { background-color: var(--cumara-menta-suave) !important; }
+.text-cumara { color: var(--cumara-oscuro) !important; }
+.text-cumara-medio { color: var(--cumara-medio) !important; }
+.border-cumara { border-color: var(--cumara-medio) !important; }
+
+.btn-cumara {
+  background-color: var(--cumara-medio);
+  color: #ffffff;
+  border: none;
+}
+.btn-cumara:hover {
+  background-color: var(--cumara-oscuro);
+  color: #ffffff;
+}
+
+.btn-outline-cumara {
+  border: 1.5px solid var(--cumara-oscuro);
+  color: var(--cumara-oscuro);
+  background: #ffffff;
+}
+.btn-outline-cumara:hover {
+  background-color: var(--cumara-oscuro);
+  color: #ffffff;
+}
+
+/* Menú lateral estilo boceto Figma: menta claro fijo en escritorio y Offcanvas en móvil */
+@media (min-width: 992px) {
+  .sidebar-figma {
+    width: 250px;
+    min-height: calc(100vh - 64px);
+    position: fixed;
+    top: 64px;
+    left: 0;
+  }
+  .contenido-figma {
+    margin-left: 250px;
+  }
+}
+
+.sidebar-figma .nav-link {
+  color: var(--cumara-oscuro);
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+}
+.sidebar-figma .nav-link.active,
+.sidebar-figma .nav-link:hover {
+  background-color: var(--cumara-claro);
+  color: var(--cumara-negro);
+}
+
+.auth-foto-leon {
+  background: linear-gradient(rgba(11, 93, 103, 0.35), rgba(11, 93, 103, 0.55)),
+              url('../img/leon-expiatorio.jpg') center/cover no-repeat;
+  min-height: 300px;
+}
